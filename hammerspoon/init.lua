@@ -73,11 +73,11 @@ hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "3", moveWindowToDisplay(3))
 --
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "A", function()
-  hs.application.launchOrFocus("Dia")
+  hs.application.launchOrFocus("Google Chrome")
 end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "B", function()
-  hs.application.launchOrFocus("Google Chrome")
+  -- hs.application.launchOrFocus("Google Chrome")
 end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "C", function()
@@ -85,7 +85,7 @@ hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "C", function()
 end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "D", function()
-  hs.application.launchOrFocus("Devin")
+  -- hs.application.launchOrFocus("Devin")
 end)
 
 -- hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "E", function()
@@ -119,7 +119,7 @@ end)
 -- end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "L", function()
-  hs.application.launchOrFocus("Slack")
+  hs.application.launchOrFocus("Linear")
 end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "M", function()
@@ -127,11 +127,11 @@ hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "M", function()
 end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "N", function()
-  hs.application.launchOrFocus("Linear")
+  hs.application.launchOrFocus("Notion")
 end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "O", function()
-  hs.application.launchOrFocus("Notion")
+  -- hs.application.launchOrFocus("TBD")
 end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "P", function()
@@ -146,12 +146,11 @@ hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "R", function()
   hs.application.launchOrFocus("Firefox")
 end)
 
--- hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "S", function()
---   hs.application.launchOrFocus("TBD")
--- end)
+hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "S", function()
+  hs.application.launchOrFocus("Slack")
+end)
 
 hs.hotkey.bind({ "cmd", "ctrl", "alt" }, "T", function()
-  -- hs.application.launchOrFocus("iTerm")
   hs.application.launchOrFocus("Ghostty")
 end)
 
