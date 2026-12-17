@@ -28,7 +28,7 @@ config.char_select_bg_color = '#0A0A0A'
 
 -- Font
 config.font = wezterm.font_with_fallback({
-  { family = 'PragmataPro Mono Liga', harfbuzz_features = {
+  { family = 'OpenMono Condensed', harfbuzz_features = {
       'calt=1', -- |\
       'clig=1', -- | | Ligatures
       'liga=1', -- |/
@@ -39,7 +39,7 @@ config.font = wezterm.font_with_fallback({
       'ss20=1', -- Tag text [stuff in here]
     },
   },
-  { family = "Symbols Nerd Font Mono", scale = 0.7 },
+  { family = "OpenMono Nerd" },
 })
 config.font_size = 16.0
 
